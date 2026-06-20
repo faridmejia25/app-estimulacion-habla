@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/layout_menu_principal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash"
+    tools:context=".MenuPrincipalActivity">
+
+    <!-- Círculos decorativos -->
+    <View
+        android:id="@+id/circle_menu_blue"
+        android:layout_width="210dp"
+        android:layout_height="210dp"
+        android:background="@drawable/circle_blue"
+        android:alpha="0.95"
+        android:translationX="-85dp"
+        android:translationY="-85dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <View
+        android:id="@+id/circle_menu_yellow"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:background="@drawable/circle_yellow"
+        android:alpha="0.95"
+        android:translationX="60dp"
+        android:translationY="-45dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <View
+        android:id="@+id/circle_menu_green"
+        android:layout_width="230dp"
+        android:layout_height="230dp"
+        android:background="@drawable/circle_green"
+        android:alpha="0.9"
+        android:translationX="95dp"
+        android:translationY="95dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Decoraciones -->
+    <TextView
+        android:id="@+id/star_menu_one"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="★"
+        android:textColor="#FFD93D"
+        android:textSize="34sp"
+        android:rotation="-10"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="110dp"
+        android:layout_marginEnd="55dp" />
+
+    <TextView
+        android:id="@+id/letter_menu_a"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="A"
+        android:textColor="#8E44EC"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:rotation="-15"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="115dp"
+        android:layout_marginStart="45dp" />
+
+    <TextView
+        android:id="@+id/letter_menu_b"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="B"
+        android:textColor="#25A9F2"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:rotation="15"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginBottom="70dp"
+        android:layout_marginStart="45dp" />
+
+    <ScrollView
+        android:id="@+id/scroll_menu_principal"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:id="@+id/contenedor_menu_principal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:paddingTop="38dp"
+            android:paddingBottom="30dp">
+
+            <!-- Tarjeta superior del perfil -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_perfil_menu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="30dp"
+                app:cardElevation="8dp"
+                app:cardBackgroundColor="#FFFFFF">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center_horizontal"
+                    android:padding="22dp">
+
+                    <ImageView
+                        android:id="@+id/imgAvatarMenu"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/perro"
+                        android:contentDescription="Avatar del niño"
+                        android:scaleType="fitCenter" />
+
+                    <TextView
+                        android:id="@+id/txtSaludoMenu"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="¡Hola, Mateo!"
+                        android:textColor="#0B3D91"
+                        android:textSize="30sp"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:layout_marginTop="10dp" />
+
+                    <TextView
+                        android:id="@+id/txtSubtituloMenu"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="¿Listo para aprender jugando?"
+                        android:textColor="#555555"
+                        android:textSize="15sp"
+                        android:gravity="center"
+                        android:layout_marginTop="4dp" />
+
+                    <LinearLayout
+                        android:id="@+id/contenedor_datos_menu"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center"
+                        android:layout_marginTop="18dp">
+
+                        <TextView
+                            android:id="@+id/txtNivelActual"
+                            android:layout_width="0dp"
+                            android:layout_height="48dp"
+                            android:layout_weight="1"
+                            android:text="Nivel actual: 1"
+                            android:textColor="#FFFFFF"
+                            android:textSize="15sp"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:background="#25A9F2" />
+
+                        <Space
+                            android:layout_width="12dp"
+                            android:layout_height="1dp" />
+
+                        <TextView
+                            android:id="@+id/txtEstrellas"
+                            android:layout_width="0dp"
+                            android:layout_height="48dp"
+                            android:layout_weight="1"
+                            android:text="⭐ 0 estrellas"
+                            android:textColor="#333333"
+                            android:textSize="15sp"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:background="#FFD93D" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:id="@+id/txtTituloNiveles"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Elige una aventura"
+                android:textColor="#0B3D91"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:layout_marginTop="28dp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Nivel 1 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNivelUno"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:text="Nivel 1  •  Primeras palabras"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#25A9F2"
+                app:cornerRadius="24dp"
+                app:icon="@android:drawable/ic_media_play"
+                app:iconTint="#FFFFFF"
+                app:iconGravity="textStart" />
+
+            <!-- Nivel 2 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNivelDos"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:text="Nivel 2  •  Sonidos y sílabas 🔒"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#7ED957"
+                app:cornerRadius="24dp"
+                app:icon="@android:drawable/ic_lock_lock"
+                app:iconTint="#FFFFFF"
+                app:iconGravity="textStart"
+                android:layout_marginTop="14dp" />
+
+            <!-- Nivel 3 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNivelTres"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:text="Nivel 3  •  Pronunciación 🔒"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#FF9F1C"
+                app:cornerRadius="24dp"
+                app:icon="@android:drawable/ic_lock_lock"
+                app:iconTint="#FFFFFF"
+                app:iconGravity="textStart"
+                android:layout_marginTop="14dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCambiarPerfil"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Cambiar perfil"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#FF6B6B"
+                app:cornerRadius="22dp"
+                app:icon="@android:drawable/ic_menu_revert"
+                app:iconTint="#FFFFFF"
+                app:iconGravity="textStart"
+                android:layout_marginTop="14dp" />
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

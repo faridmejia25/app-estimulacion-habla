@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/layoutSplash"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash"
+    tools:context=".SplashActivity">
+
+    <!-- Decoración azul superior izquierda -->
+    <View
+        android:id="@+id/blobAzul"
+        android:layout_width="210dp"
+        android:layout_height="210dp"
+        android:background="@drawable/circle_blue"
+        android:alpha="0.95"
+        android:translationX="-80dp"
+        android:translationY="-80dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Decoración verde superior derecha -->
+    <View
+        android:id="@+id/blobVerde"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:background="@drawable/circle_green"
+        android:alpha="0.95"
+        android:translationX="70dp"
+        android:translationY="-60dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Decoración naranja inferior izquierda -->
+    <View
+        android:id="@+id/blobNaranja"
+        android:layout_width="190dp"
+        android:layout_height="190dp"
+        android:background="@drawable/circle_orange"
+        android:alpha="0.95"
+        android:translationX="-70dp"
+        android:translationY="70dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Decoración amarilla inferior derecha -->
+    <View
+        android:id="@+id/blobAmarillo"
+        android:layout_width="210dp"
+        android:layout_height="210dp"
+        android:background="@drawable/circle_yellow"
+        android:alpha="0.95"
+        android:translationX="80dp"
+        android:translationY="80dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Decoración morada pequeña -->
+    <View
+        android:id="@+id/circuloMorado"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:background="@drawable/circle_purple"
+        android:alpha="0.85"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="80dp"
+        android:layout_marginStart="40dp" />
+
+    <!-- Estrellitas decorativas -->
+
+    <TextView
+        android:id="@+id/estrella1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="120dp"
+        android:layout_marginEnd="20dp"
+        android:text="★"
+        android:textColor="#FFD93D"
+        android:textSize="30sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/estrella2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="★"
+        android:textColor="#FF6B6B"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginBottom="140dp"
+        android:layout_marginStart="55dp" />
+
+    <!-- Logo central -->
+
+    <TextView
+        android:id="@+id/letraA"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="268dp"
+        android:rotation="-15"
+        android:text="A"
+        android:textColor="#8E44EC"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/blobAzul" />
+
+    <TextView
+        android:id="@+id/letraB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="280dp"
+        android:layout_marginEnd="28dp"
+        android:rotation="15"
+        android:text="B"
+        android:textColor="#4A90E2"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/blobVerde" />
+
+    <ImageView
+        android:id="@+id/imgLogoSplash"
+        android:layout_width="316dp"
+        android:layout_height="306dp"
+        android:contentDescription="Logo Palabritas"
+        android:scaleType="fitCenter"
+        android:src="@drawable/palabritas_logo"
+        app:layout_constraintBottom_toTopOf="@id/txtCargando"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <!-- Icono decorativo -->
+    <TextView
+        android:id="@+id/txtCohete"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🚀"
+        android:textSize="42sp"
+        app:layout_constraintTop_toBottomOf="@id/imgLogoSplash"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp" />
+
+    <TextView
+        android:id="@+id/txtCargando"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Preparando tu aventura..."
+        android:textColor="#0B3D91"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/txtCohete"
+        app:layout_constraintBottom_toTopOf="@id/progressSplash"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp" />
+
+    <ProgressBar
+        android:id="@+id/progressSplash"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="230dp"
+        android:layout_height="18dp"
+        android:indeterminate="false"
+        android:max="100"
+        android:progress="0"
+        android:progressDrawable="@drawable/progress_splash"
+        app:layout_constraintTop_toBottomOf="@id/txtCargando"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="18dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
